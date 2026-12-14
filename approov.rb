@@ -9,7 +9,7 @@
 # The release pipeline opens that PR automatically for each new version.
 
 class Approov < Formula
-  desc "Administration and integration tooling for the Approov mobile app attestation service"
+  desc "Administration and integration tooling for Approov mobile app attestation"
   homepage "https://approov.io"
   version "3.6.1"
   # Commercial licence — no SPDX identifier applies.
