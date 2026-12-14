@@ -34,6 +34,6 @@ class Approov < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/approov --version")
+    assert_match "Approov Tool #{version}", shell_output("#{bin}/approov 2>&1", 1)
   end
 end
